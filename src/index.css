@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-background text-on-background antialiased;
+  }
+}
+
+@layer components {
+  .elevation-l1 {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+  }
+  .elevation-l2 {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(8px);
+    border: 1px solid #E5E7EB;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+  }
+  .code-container {
+    background-color: #1F2937;
+    color: #F9FAFB;
+  }
+}
